@@ -18,7 +18,7 @@ These need to be better organized, but some basic guidelines are presented below
   + Typedefs should match the casing of the types they are aliasing.  For example, a typedef on a template parameter might be all uppercase, while a typedef on a user-defined type should be CamelCase.
 
 
-## Coding guidelines bases on [Emscripten Limitations](http://kripken.github.io/emscripten-site/docs/porting/guidelines/portability_guidelines.html):
+## Coding guidelines based on [Emscripten Limitations](http://kripken.github.io/emscripten-site/docs/porting/guidelines/portability_guidelines.html):
 
 * Try to avoid use of 64-bit integers (that is, the "long long" type).  Emscripten has to emulate these an it can cause a notable slowdown.
 
