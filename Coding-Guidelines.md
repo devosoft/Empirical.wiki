@@ -1,4 +1,6 @@
-These need to be better organized, but some basic guidelines are:
+These need to be better organized, but some basic guidelines are presented below.
+
+## Coding guidelines for code layout an naming schemes:
 
 * All code should be in header files for ease of inclusion into Emscripten projects.
 
@@ -14,3 +16,14 @@ These need to be better organized, but some basic guidelines are:
   + Constants should be ALL_UPPERCASE, with words separated by underscores
   + Templated types should be ALL_UPPERCASE.
   + Typedefs should match the casing of the types they are aliasing.  For example, a typedef on a template parameter might be all uppercase, while a typedef on a user-defined type should be CamelCase.
+
+
+## Coding guidelines bases on [Emscripten Limitations](http://kripken.github.io/emscripten-site/docs/porting/guidelines/portability_guidelines.html):
+
+* Try to avoid use of 64-bit integers (that is, the "long long" type).  Emscripten has to emulate these an it can cause a notable slowdown.
+
+* Do not rely on exceptions when possible.  Emscripten is slow at dealing with them and they can slow down code even when not triggered.
+
+* Do not write multi-threaded code that uses shared state.  Javascript cannot (yet?) handle such code and as such Emscripten cannot compile it.
+
+* Obviously, do not use any architecture-specific tricks, such as assuming endianness, doing unaligned reads or writes, directly accessing registers, etc.
