@@ -15,3 +15,5 @@ Files are divided up into the following directories:
 
 Many of these directories are under construction.
 
+Before doing any coding in Empirical, please refer to our [[Coding Guidelines]].
+
