@@ -4,7 +4,7 @@ Empirical is a set of C++ tools that facilitate the development of scientific so
 
 The entire project consists of header files that can be included into other projects.  In order to use the Emscripten-related files, you need to first download the [Emscripten SDK](http://kripken.github.io/emscripten-site/docs/getting_started/downloads.html).
 
-Files are currently divided up into the following directories:
+Files are divided up into the following directories:
 
 * tools/ - Basic tools that are generally useful for scientific software; no outside dependencies.
 * emtools/ - Basic tools that make use of emscripten functionality
